@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mon code de la route</title>
+<meta name="claude:search" content="Entraînement au code de la route français (ETG, permis B) : séries courtes, examen blanc de 40 questions chronométré, reprise des erreurs, quiz de panneaux et fiches. Chaque réponse est expliquée avec une règle à retenir. Style panneaux routiers, bleu, blanc et jaune.">
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icone.png">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Mon code"><meta name="theme-color" content="#1250a4">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1420);--ink:light-dark(#14181f,#eef3f9);--soft:light-dark(#eef2f7,#182436);--line:light-dark(#c3ccd8,#33445c);--mute:light-dark(#4d5867,#aab8ca);--blue:#1250a4;--link:light-dark(#1250a4,#8fc0ff);--yel:#ffc914;--ok:light-dark(#0f7a43,#5fd699);--okb:light-dark(#e0f5e9,#123524);--ko:light-dark(#b9161e,#ff8d8d);--kob:light-dark(#fde7e7,#40191c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Overpass,Arial,sans-serif;overflow-x:clip}
+.w{max-width:1120px;margin:auto;padding:0 max(16px,4vw)}h1,h2,h3{line-height:1.1;margin:0;font-weight:800}h1{font-size:clamp(32px,6vw,50px)}h2{font-size:26px;margin:36px 0 14px}p{margin:8px 0}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer;min-height:44px;border:0;border-radius:10px;background:none}button:focus-visible,input:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid var(--yel);outline-offset:2px;box-shadow:0 0 0 2px #14181f}
+.big{background:var(--yel);color:#14181f;font-weight:800;padding:14px 26px}.alt{background:var(--soft);font-weight:600;padding:10px 18px}button:disabled{opacity:.45;cursor:default}svg{display:block;width:100%;height:auto}[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+nav{background:var(--blue);color:#fff}nav .w{display:flex;gap:4px;overflow-x:auto}nav a{color:#fff;text-decoration:none;font-weight:600;padding:13px 12px 10px;border-bottom:4px solid transparent;white-space:nowrap}nav a[aria-current]{border-color:var(--yel)}
+.hero{background:var(--blue);color:#fff;overflow:hidden}.hero .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:center;padding-top:20px;padding-bottom:28px}.hero p{max-width:34em}.hero svg{border-radius:14px}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}.hero .alt{background:#fff;color:#1250a4}
+.th{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:10px}.th button{background:var(--soft);padding:14px 16px;text-align:left;line-height:1.35}.th small,.mut{color:var(--mute);font-size:15px}.th small{display:block}.bar{display:block;height:8px;border-radius:4px;background:var(--line);margin-top:10px;overflow:hidden}.bar i{display:block;height:100%;background:var(--ok)}.row{display:flex;justify-content:space-between;gap:10px;font-weight:600}
+.q{padding-top:18px;padding-bottom:50px}.top{display:flex;gap:12px;align-items:center;justify-content:space-between}.prog{height:8px;background:var(--line);border-radius:4px;overflow:hidden;margin:10px 0 18px}.prog i{display:block;height:100%;background:var(--link)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:26px;align-items:start}.two.one{grid-template-columns:minmax(0,720px);justify-content:center}.fig svg{border-radius:14px}.q h1{font-size:clamp(22px,3.4vw,29px);line-height:1.25}.hint{font-weight:600;color:var(--link)}
+.o{display:flex;width:100%;gap:12px;align-items:center;text-align:left;background:var(--bg);border:2px solid var(--line);padding:11px 14px;margin:9px 0;line-height:1.35}.o b{flex:none;width:32px;height:32px;border-radius:7px;display:grid;place-items:center;background:var(--soft)}.o[aria-pressed=true]{border-color:var(--link);background:var(--soft)}.o[aria-pressed=true] b{background:var(--blue);color:#fff}.o.ok{border-color:var(--ok);background:var(--okb)}.o.ko{border-color:var(--ko);background:var(--kob)}.o:disabled{opacity:1}.o em{margin-left:auto;font-style:normal;font-weight:600;font-size:15px;flex:none}
+.why{margin-top:16px}.why h3{font-size:21px}.keep{background:var(--yel);color:#14181f;border-radius:10px;padding:13px 16px;font-weight:600}.ok h3,.tok{color:var(--ok)}.ko h3,.tko{color:var(--ko)}
+.barres p{display:grid;grid-template-columns:38px 1fr 56px;gap:8px;align-items:center}.barres span{display:flex;height:20px}.barres i{background:#2f7bf0}.barres u{background:#d2232a}.barres em{font-style:normal;font-weight:800}.barres small{color:var(--mute)}
+.signs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:18px 22px}.signs div{display:grid;grid-template-columns:78px 1fr;gap:12px;align-items:center;line-height:1.3;font-size:15px}.signs b{display:block;font-size:17px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:26px}.facts dl{margin:8px 0}.facts dl div{display:flex;justify-content:space-between;gap:14px;border-bottom:1px solid var(--line);padding:7px 0}.facts dd{margin:0;font-weight:800;text-align:right}
+.score{font-size:72px;font-weight:800;line-height:1}.rv{border-top:1px solid var(--line);padding:14px 0}.kpi{display:flex;flex-wrap:wrap;gap:14px 44px}.kpi b{display:block;font-size:42px;line-height:1.1}input[type=date]{background:var(--bg);border:2px solid var(--line);border-radius:10px;padding:9px 12px;min-height:44px}
+@media(max-width:700px){.two,.hero .w{grid-template-columns:minmax(0,1fr)}.hero svg{order:-1;max-height:210px}.big{width:100%}.acts .alt{flex:1}}
+</style>
+<nav aria-label="Menu"><div class="w"><a href="#accueil">Accueil</a><a href="#themes">Thèmes</a><a href="#fiches">Fiches</a><a href="#progres">Progrès</a></div></nav>
+<main id="app"><p class="w">Chargement de ton entraînement…</p></main>
+<script src="figures.js"></script><script src="questions.js"></script>
+<script>
+{
+const $ = s => document.querySelector(s), app = $('#app'), esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+const mix = a => { a = [...a]; for (let i = a.length; i > 1;) { const j = Math.random() * i-- | 0;[a[i], a[j]] = [a[j], a[i]]; } return a; };
+const DAY = 864e5, KEY = 'mon-code-frerot-v1', GAP = [0, 1, 3, 7, 14, 30];
+const day = (d = new Date()) => d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+let st = { q: {}, ex: [], days: {}, exam: '', examT: 0 }, extra = [], S = null, tick = 0, doc = null, ready = false, saveT = 0, sync = '';
+try { st = { ...st, ...JSON.parse(localStorage.getItem(KEY) || '{}') }; } catch (e) { }
+
+const merge = (a, b) => {
+  const q = { ...a.q }; for (const [k, v] of Object.entries(b.q || {})) if (!q[k] || v.t > q[k].t) q[k] = v;
+  const ex = [...new Map([...(a.ex || []), ...(b.ex || [])].map(e => [e.t, e])).values()].sort((x, y) => x.t - y.t).slice(-60);
+  const days = { ...a.days }; for (const [k, v] of Object.entries(b.days || {})) days[k] = Math.max(days[k] || 0, v);
+  const n = (b.examT || 0) > (a.examT || 0) ? b : a; return { q, ex, days, exam: n.exam || '', examT: n.examT || 0 };
+};
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) { } if (!ready) return; clearTimeout(saveT); saveT = setTimeout(async () => { try { await doc.set(JSON.parse(JSON.stringify(st))); sync = 'Progression enregistrée'; } catch (e) { sync = 'Progression gardée sur cet appareil seulement'; } }, 900); };
+
+// Quiz de panneaux fabriqué à partir de la galerie
+const signQ = Object.entries(SIGNS).map(([k, v]) => ({ id: 's_' + k, th: 'X', q: 'Que signifie ce panneau ?', f: { s: k }, make: () => { const same = Object.entries(SIGNS).filter(([j, u]) => j !== k && u[3] === v[3]), rest = Object.entries(SIGNS).filter(([j, u]) => j !== k && u[3] !== v[3]); return [v[1], ...[...mix(same), ...mix(rest)].slice(0, 2).map(e => e[1][1])]; }, a: [0], w: v[0] + '. ' + v[1] + '.', r: v[0] }));
+const good = x => x && THEMES[x.th] && x.q && Array.isArray(x.o) && x.o.length > 1 && Array.isArray(x.a) && x.a.length && x.a.every(i => i in x.o);
+const bank = () => [...Q, ...extra], all = () => [...bank(), ...signQ], byId = id => all().find(x => x.id === id);
+const due = x => { const s = st.q[x.id]; return !s ? 0 : s.b === 0 ? 3 : Date.now() > s.t + GAP[Math.min(s.b, 5)] * DAY ? 2 : -1; };
+const errs = () => all().filter(x => st.q[x.id]?.b === 0);
+const pick = (src, n) => mix(src).sort((a, b) => due(b) - due(a)).slice(0, n);
+const mastery = t => { const l = bank().filter(x => x.th === t); return [l.filter(x => st.q[x.id]?.b >= 2).length, l.length]; };
+
+function start(list, mode, sec = 0) {
+  if (!list.length) return;
+  S = { mode, sec, i: 0, items: mix(list).map(x => { const o = x.make ? x.make() : x.o; return { id: x.id, o, ord: mix(o.map((_, i) => i)), sel: [], done: false }; }) };
+  show();
+}
+const examen = sec => { let l = []; for (const [t, v] of Object.entries(THEMES)) l.push(...mix(bank().filter(x => x.th === t)).slice(0, v[1])); start(l, 'exam', sec); };
+const right = it => { const x = byId(it.id); return x && it.sel.length === x.a.length && x.a.every(i => it.sel.includes(i)); };
+function note(it) {
+  const o = st.q[it.id] || { n: 0, ok: 0, b: 0 }, r = right(it);
+  st.q[it.id] = { n: o.n + 1, ok: o.ok + (r ? 1 : 0), b: r ? Math.min(5, o.b + 1) : 0, t: Date.now() }; const d = day(); st.days[d] = (st.days[d] || 0) + 1; save();
+}
+function valid(timeout) {
+  const it = S.items[S.i]; if (it.done || (!it.sel.length && !timeout)) return; it.done = true; note(it);
+  if (S.mode === 'exam') next(); else { show(); $('#suiv')?.focus({ preventScroll: true }); $('.why')?.scrollIntoView({ block: 'nearest' }); }
+}
+function next() {
+  S.i++;
+  if (S.i >= S.items.length && S.mode === 'exam') { st.ex.push({ t: Date.now(), s: S.items.filter(right).length, n: S.items.length }); save(); }
+  show(); scrollTo(0, 0);
+}
+
+function show() {
+  clearInterval(tick); if (!S) return page(); if (S.i >= S.items.length) return result();
+  const it = S.items[S.i], x = byId(it.id); if (!x) { S.items.splice(S.i, 1); return show(); }
+  const fig = figure(x.f) + (it.done && x.fx ? figure(x.fx) : ''), ok = right(it), ex = S.mode === 'exam', k = x.a.length;
+  app.innerHTML = `<div class="w q"><div class="top"><b>Question ${S.i + 1} sur ${S.items.length}</b><span class="mut">${esc(THEMES[x.th]?.[0] || 'Panneaux')}</span><b id="chrono"></b><button class="alt" data-go="quit">Quitter</button></div><div class="prog"><i style="width:${S.i / S.items.length * 100}%"></i></div>
+  <div class="two ${fig ? '' : 'one'}">${fig ? `<div class="fig">${fig}</div>` : ''}<div><h1>${esc(x.q)}</h1><p class="hint">${k > 1 ? k + ' réponses attendues' : '1 réponse attendue'}</p>
+  ${it.ord.map((o, n) => { const c = it.sel.includes(o), g = x.a.includes(o); return `<button class="o ${it.done ? g ? 'ok' : c ? 'ko' : '' : ''}" data-o="${o}" aria-pressed="${c}" ${it.done ? 'disabled' : ''}><b>${'ABCDEF'[n]}</b><span>${esc(it.o[o])}</span>${it.done && (g || c) ? `<em>${g ? c ? 'Juste' : 'Il fallait cocher' : 'Faux'}</em>` : ''}</button>`; }).join('')}
+  ${it.done ? `<div class="why ${ok ? 'ok' : 'ko'}" aria-live="polite"><h3>${ok ? 'Bien vu' : 'Pas encore'}</h3><p>${esc(x.w)}</p><p class="keep">À retenir : ${esc(x.r)}</p>${ok ? '' : '<p class="mut">Cette question reviendra dans tes erreurs.</p>'}<div class="acts"><button class="big" id="suiv" data-go="next">${S.i + 1 < S.items.length ? 'Question suivante' : 'Voir mon résultat'}</button><button class="alt" data-go="copy">Copier pour demander à Claude</button></div></div>` : `<div class="acts"><button class="big" id="val" data-go="val" ${it.sel.length ? '' : 'disabled'}>Valider</button></div>`}</div></div></div>`;
+  if (S.sec && !it.done) { it.end ??= Date.now() + S.sec * 1000; const f = () => { const r = Math.max(0, Math.ceil((it.end - Date.now()) / 1000)), c = $('#chrono'); if (c) { c.textContent = r + ' s'; c.className = r < 6 ? 'tko' : ''; } if (!r) { clearInterval(tick); valid(true); } }; tick = setInterval(f, 250); f(); }
+}
+function result() {
+  const n = S.items.length, s = S.items.filter(right).length, bad = S.items.filter(i => !right(i)), ex = S.mode === 'exam', pass = s >= Math.ceil(n * 35 / 40);
+  app.innerHTML = `<div class="w q"><p class="score ${pass ? 'tok' : 'tko'}">${s}/${n}</p><h1>${ex ? pass ? 'Tu aurais eu ton code' : `Il te manque ${Math.ceil(n * 35 / 40) - s} bonne${Math.ceil(n * 35 / 40) - s > 1 ? 's' : ''} réponse${Math.ceil(n * 35 / 40) - s > 1 ? 's' : ''}` : bad.length ? 'Série terminée' : 'Sans faute'}</h1>
+  <div class="acts"><button class="big" data-go="serie">Nouvelle série</button>${bad.length ? '<button class="alt" data-go="rebad">Refaire mes fautes</button>' : ''}<button class="alt" data-go="quit">Accueil</button></div>
+  ${bad.length ? '<h2>À revoir</h2>' + bad.map(i => { const x = byId(i.id); return `<div class="rv two ${x.f ? '' : 'one'}" ${x.f ? '' : 'style="justify-content:start"'}>${x.f ? `<div class="fig" style="max-width:300px">${figure(x.f)}</div>` : ''}<div><b>${esc(x.q)}</b><p class="tko">Ta réponse : ${esc(i.sel.map(k => i.o[k]).join(' ; ') || 'aucune')}</p><p class="tok">Bonne réponse : ${esc(x.a.map(k => i.o[k]).join(' ; '))}</p><p>${esc(x.w)}</p><p><b>À retenir :</b> ${esc(x.r)}</p></div></div>`; }).join('') : ''}</div>`;
+}
+
+const hero = svg(560, 360, `<rect width="560" height="360" fill="#8fc6ee"/><circle cx="440" cy="70" r="34" fill="#fff3b8"/><path d="M0 190Q110 110 230 175T420 150 560 180V360H0z" fill="#7fa9b8"/><path d="M0 215Q150 170 300 205T560 200V360H0z" fill="#6f9b57"/><path d="M262 204h36L470 360H90z" fill="#4b5058"/><path d="M262 204 90 360h14L266 204zM298 204 470 360h-14L294 204z" fill="#fff"/><path d="M279 212h2l1 14h-4zM277 238h6l2 24h-10zM273 280h14l5 46h-24z" fill="#fff"/><path d="M452 190h9v150h-9zM118 200h6v90h-6z" fill="#7b838d"/>${sign('rencontre', 400, 92, 1.12)}${sign('cedez', 84, 130, .74)}<g transform="translate(90 34) scale(.85)"><path d="M236 300q4-34 14-38h60q10 4 14 38v34h-88z" fill="#c81e28"/><path d="M252 270h56l8 26h-72z" fill="#dfeaf5"/><path d="M240 308h16v9h-16zM304 308h16v9h-16z" fill="#ff8a8a"/><path d="M240 334h18v12h-18zM302 334h18v12h-18z" fill="#15181c"/></g>`, 'Route de campagne avec panneaux');
+const card = t => { const [a, n] = mastery(t), v = THEMES[t]; return `<button data-th="${t}"><span class="row"><span>${v[0]}</span><span>${a}/${n}</span></span><small>${v[2]}</small><span class="bar"><i style="width:${a / n * 100}%"></i></span></button>`; };
+const left = () => { if (!st.exam) return ''; const [y, m, d] = st.exam.split('-').map(Number), n = Math.round((new Date(y, m - 1, d) - new Date().setHours(0, 0, 0, 0)) / DAY); return n > 0 ? `Examen dans ${n} jour${n > 1 ? 's' : ''}` : n === 0 ? 'C’est aujourd’hui. Bonne route !' : ''; };
+const V = {
+  accueil() {
+    const e = errs().length, t = st.days[day()] || 0;
+    return `<section class="hero"><div class="w"><div><h1>Mon code de la route</h1><p>10 questions, une explication après chacune. Ce que tu rates revient jusqu’à ce que ce soit acquis.</p><p><b>${[left(), t ? `${t} question${t > 1 ? 's' : ''} aujourd’hui` : ''].filter(Boolean).join(' · ')}</b></p><div class="acts"><button class="big" data-go="serie">Lancer ma série</button>${e ? `<button class="alt" data-go="errs">Mes erreurs (${e})</button>` : ''}</div></div>${hero}</div></section>
+    <div class="w"><h2>Examen blanc</h2><p>40 questions, sans correction avant la fin. Il faut 35 bonnes réponses.</p><div class="acts"><button class="big" data-go="ex20">20 s par question</button><button class="alt" data-go="ex40">40 s par question</button><button class="alt" data-go="ex0">Sans chrono</button></div>
+    <h2>Panneaux éclair</h2><p>10 panneaux à reconnaître parmi ${signQ.length}.</p><div class="acts"><button class="alt" data-go="signs">Lancer le quiz</button></div><h2>Par thème</h2><div class="th">${Object.keys(THEMES).map(card).join('')}</div><p class="mut" style="padding:24px 0 40px">${bank().length} questions originales, indépendantes des applis et de la banque officielle de l’examen. En cas de doute, Légifrance et ton auto-école font foi.</p></div>`;
+  },
+  themes: () => `<div class="w q"><h1>Choisis un thème</h1><p class="mut">Une question est acquise après deux bonnes réponses de suite.</p><div class="th" style="margin-top:18px">${Object.keys(THEMES).map(card).join('')}</div></div>`,
+  fiches() {
+    const F = [['Vitesses, conducteur confirmé', [['Autoroute', '130, pluie 110'], ['Chaussées séparées', '110, pluie 100'], ['Autres routes', '80 (90 si indiqué)'], ['Agglomération', '50'], ['Visibilité sous 50 m', '50 partout']]], ['Vitesses en probatoire', [['Autoroute', '110'], ['Chaussées séparées', '100'], ['Autres routes', '80'], ['Agglomération', '50']]], ['Alcool', [['Probatoire', '0,2 g/l'], ['Autres conducteurs', '0,5 g/l'], ['Délit', 'dès 0,8 g/l'], ['Pic à jeun', '30 min'], ['Pic après repas', '1 h']]], ['Distances', [['Réaction à 50 km/h', '14 m'], ['Arrêt à 50, sec', '25 m'], ['Arrêt à 90, sec', '81 m'], ['Arrêt à 130, sec', '169 m'], ['Sécurité', '2 secondes'], ['Dépasser un vélo', '1 m / 1,50 m']]], ['Points perdus', [['Téléphone, ceinture', '3'], ['Stop, feu rouge, priorité', '4'], ['Priorité à un piéton', '6'], ['Alcool', '6']]], ['Urgences', [['SAMU', '15'], ['Police', '17'], ['Pompiers', '18'], ['Europe', '112'], ['Par SMS', '114']]]];
+    return `<div class="w q"><h1>Les chiffres à connaître</h1><div class="facts" style="margin-top:22px">${F.map(([t, l]) => `<section><h3>${t}</h3><dl>${l.map(([a, b]) => `<div><dt>${a}</dt><dd>${b}</dd></div>`).join('')}</dl></section>`).join('')}</div><h2>Qui commande ?</h2><p class="keep">Agent, puis feux, puis panneaux, puis priorité à droite.</p>${[...new Set(Object.values(SIGNS).map(s => s[3]))].map(g => `<h2>${g}</h2><div class="signs">${Object.entries(SIGNS).filter(e => e[1][3] === g).map(([k, v]) => `<div>${svg(100, 100, sign(k), v[0])}<span><b>${v[0]}</b>${v[1]}</span></div>`).join('')}</div>`).join('')}</div>`;
+  },
+  progres() {
+    const l = Object.values(st.q), n = l.reduce((a, x) => a + x.n, 0), ok = l.reduce((a, x) => a + x.ok, 0), m = bank().filter(x => st.q[x.id]?.b >= 2).length;
+    return `<div class="w q"><h1>Mes progrès</h1><div class="kpi" style="margin:22px 0"><div><b>${m}/${bank().length}</b>questions acquises</div><div><b>${n ? Math.round(ok / n * 100) + ' %' : '–'}</b>de bonnes réponses</div><div><b>${errs().length}</b>erreurs à reprendre</div></div><p><label for="exam"><b>Date de mon examen</b></label><br><input type="date" id="exam" value="${esc(st.exam)}"> ${left()}</p><h2>Examens blancs</h2>${st.ex.length ? st.ex.slice(-8).reverse().map(e => `<div style="margin:12px 0"><span class="row"><span>${new Date(e.t).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long' })}</span><span class="${e.s >= 35 ? 'tok' : 'tko'}">${e.s}/${e.n}</span></span><span class="bar"><i style="width:${e.s / e.n * 100}%;${e.s >= 35 ? '' : 'background:var(--ko)'}"></i></span></div>`).join('') : '<p>Aucun pour l’instant. Fais-en un pour connaître ton niveau de départ.</p>'}<p class="mut">Repère pour réserver : trois examens blancs de suite à 37 ou plus.</p><p class="mut">${sync}</p></div>`;
+  },
+};
+function page() { const h = V[location.hash.slice(1)] ? location.hash.slice(1) : 'accueil'; document.querySelectorAll('nav a').forEach(a => a.hash === '#' + h ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current')); app.innerHTML = V[h](); }
+const GO = {
+  serie: () => start(pick(bank(), 10), 'train'), errs: () => start(mix(errs()).slice(0, 20), 'train'), signs: () => start(pick(signQ, 10), 'train'), ex20: () => examen(20), ex40: () => examen(40), ex0: () => examen(0),
+  val: () => valid(), next, quit() { S = null; show(); scrollTo(0, 0); }, rebad: () => start(S.items.filter(i => !right(i)).map(i => byId(i.id)), 'train'),
+  copy(b) { const it = S.items[S.i], x = byId(it.id); navigator.clipboard.writeText(`Explique-moi cette question de code autrement, puis donne-moi 2 questions similaires.\n${x.q}\n${it.o.map(t => '- ' + t).join('\n')}\nBonne réponse : ${x.a.map(k => it.o[k]).join(' ; ')}\nMa réponse : ${it.sel.map(k => it.o[k]).join(' ; ') || 'aucune'}`).then(() => b.textContent = 'Copié, colle-le dans le chat', () => b.textContent = 'Copie impossible ici'); },
+};
+app.addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return; const d = b.dataset;
+  if (d.go) GO[d.go](b); else if (d.th) { start(pick(bank().filter(x => x.th === d.th), 10), 'train'); scrollTo(0, 0); }
+  else if (d.o) { const it = S.items[S.i], o = +d.o, k = byId(it.id).a.length; it.sel = k === 1 ? [o] : it.sel.includes(o) ? it.sel.filter(v => v !== o) : [...it.sel, o]; app.querySelectorAll('.o').forEach(n => n.setAttribute('aria-pressed', it.sel.includes(+n.dataset.o))); $('#val').disabled = !it.sel.length; }
+});
+app.addEventListener('change', e => { if (e.target.id === 'exam') { st.exam = e.target.value; st.examT = Date.now(); save(); page(); } });
+addEventListener('keydown', e => { if (!S || S.i >= S.items.length || e.ctrlKey || e.metaKey || e.altKey) return; const n = 'abcdef'.indexOf(e.key.toLowerCase()); if (n >= 0 && e.key.length === 1) app.querySelectorAll('.o')[n]?.click(); else if (e.key === 'Enter' && e.target.tagName !== 'BUTTON') { e.preventDefault(); ($('#suiv') || $('#val'))?.click(); } });
+addEventListener('hashchange', () => { S = null; show(); scrollTo(0, 0); });
+document.querySelector('nav').addEventListener('click', e => { if (S && e.target.hash === (location.hash || '#accueil')) { S = null; show(); } });
+
+const hot = window.claude?.hot; hot?.snapshot(() => ({ S })); const boot = d => { if (d?.S && d.S.items?.every(i => byId(i.id))) S = d.S; show(); };
+hot?.ready ? hot.ready(boot) : boot(hot?.data); if (!S) show();
+
+(async () => {
+  try {
+    const db = await window.claude?.use?.('db'); if (!db) { sync = 'Progression gardée sur cet appareil seulement'; return; }
+    doc = db.doc('suivi/main');
+    doc.onSnapshot(s => { if (s.metadata?.fromCache) return; if (s.exists) st = merge(st, s.data()); ready = true; if (!S && !app.contains(document.activeElement)) page(); }, () => { sync = 'Progression gardée sur cet appareil seulement'; });
+    db.collection('questions').onSnapshot(s => { extra = s.docs.map(d => ({ ...d.data(), id: 'c_' + d.id })).filter(good); if (!S && !app.contains(document.activeElement)) page(); }, () => { });
+  } catch (e) { sync = 'Progression gardée sur cet appareil seulement'; }
+})();
+}
+</script>
+<script>if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});</script></body></html>
